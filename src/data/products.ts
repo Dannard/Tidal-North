@@ -1,0 +1,118 @@
+import type { Product } from "@/types/domain";
+
+export const products: Product[] = [
+  {
+    id: "prod_001",
+    slug: "north-current-4-3-wetsuit",
+    name: "North Current 4/3 Wetsuit",
+    category: "Wetsuits",
+    price: 329,
+    currency: "USD",
+    shortDescription: "Flexible cold-water suit built for long shoulder-season sessions.",
+    longDescription:
+      "A 4/3 suit designed for variable Atlantic temperatures. Limestone neoprene, sealed seams, and an ergonomic paddle panel keep movement natural in colder breaks.",
+    images: [
+      "/images/products/wetsuit.jpg",
+    ],
+    sizes: ["S", "M", "L", "XL"],
+    materials: ["Limestone neoprene", "Glide liner", "Sealed seams"],
+    featured: true,
+    inStock: true,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+  {
+    id: "prod_002",
+    slug: "reef-line-shortboard-62",
+    name: "Reef Line Shortboard 6'2",
+    category: "Boards",
+    price: 710,
+    currency: "USD",
+    shortDescription: "Fast rail-to-rail board for punchy beach breaks.",
+    longDescription:
+      "Balanced entry rocker and carbon rail tape for speed through sections. Built for surfers who want quick response without sacrificing hold in steeper pockets.",
+    images: [
+      "/images/products/shortboard.jpg",
+    ],
+    sizes: ["6'0", "6'2", "6'4"],
+    materials: ["PU core", "Fiberglass", "Carbon rail tape"],
+    featured: true,
+    inStock: true,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+  {
+    id: "prod_003",
+    slug: "tidal-wax-kit",
+    name: "Tidal Wax Kit",
+    category: "Accessories",
+    price: 28,
+    currency: "USD",
+    shortDescription: "Temperature-specific wax set for year-round coastal conditions.",
+    longDescription:
+      "A compact kit with basecoat and topcoat options for cold, cool, and warm water days. Includes scraper comb and reusable tin.",
+    images: [
+      "/images/products/wax-kit.jpg",
+    ],
+    sizes: ["One Size"],
+    materials: ["Natural wax blend", "Aluminum tin"],
+    featured: false,
+    inStock: true,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+  {
+    id: "prod_004",
+    slug: "storm-watch-poncho",
+    name: "Storm Watch Poncho",
+    category: "Apparel",
+    price: 118,
+    currency: "USD",
+    shortDescription: "Water-resistant changing poncho for windy carpark mornings.",
+    longDescription:
+      "Heavy cotton blend with a weather-treated shell and oversized hood. Designed for warmth and privacy between sessions.",
+    images: [
+      "/images/products/poncho.jpg",
+    ],
+    sizes: ["S/M", "L/XL"],
+    materials: ["Cotton blend", "DWR shell"],
+    featured: true,
+    inStock: true,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+  {
+    id: "prod_005",
+    slug: "breakline-traction-pad",
+    name: "Breakline Traction Pad",
+    category: "Accessories",
+    price: 52,
+    currency: "USD",
+    shortDescription: "Three-piece grip pad with steep kick for late takeoffs.",
+    longDescription:
+      "EVA pattern tuned for wet boots and bare feet. Strong 3M adhesive, beveled edges, and extra center arch support.",
+    images: [
+      "/images/products/traction-pad.jpg",
+    ],
+    sizes: ["One Size"],
+    materials: ["EVA foam", "Marine adhesive"],
+    featured: false,
+    inStock: true,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+  {
+    id: "prod_006",
+    slug: "northline-fleece",
+    name: "Northline Fleece",
+    category: "Apparel",
+    price: 94,
+    currency: "USD",
+    shortDescription: "Post-surf fleece cut for windy coast roads.",
+    longDescription:
+      "Midweight recycled fleece with reinforced elbows and zip chest pocket. Built for layering from dawn checks to late drives.",
+    images: [
+      "/images/products/fleece.jpg",
+    ],
+    sizes: ["S", "M", "L", "XL"],
+    materials: ["Recycled polyester", "Nylon reinforcements"],
+    featured: false,
+    inStock: false,
+    imageMeta: { width: 1600, height: 2000, altQuality: "descriptive" },
+  },
+];

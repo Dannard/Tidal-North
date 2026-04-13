@@ -1,0 +1,8 @@
+# Suppress GitHub language statistics for this demo repository.
+# Remove these lines if you want normal language breakdown on GitHub.
+*.ts linguist-detectable=false
+*.tsx linguist-detectable=false
+*.js linguist-detectable=false
+*.jsx linguist-detectable=false
+*.css linguist-detectable=false
+*.mdx linguist-detectable=false

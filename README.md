@@ -2,6 +2,10 @@
 
 Tidal North is a modern surf lifestyle website built to present a complete brand experience across product discovery, event promotion, and editorial storytelling.
 
+## Live Site
+
+- Production: https://tidal-north.vercel.app
+
 ## What This Project Includes
 
 - Brand-led homepage with full-bleed hero, featured products, events, gallery, and newsletter CTA
@@ -18,6 +22,13 @@ Tidal North is a modern surf lifestyle website built to present a complete brand
 - Tailwind CSS
 - Framer Motion (targeted UI motion)
 - MDX content rendering
+
+## UX & Product Scope
+
+- Clear conversion paths from brand storytelling to shop and events
+- Structured content model for products, events, and journal entries
+- Mobile-first navigation and responsive image delivery
+- Checkout and newsletter flows with safe, environment-guarded behavior
 
 ## Project Structure
 
@@ -43,6 +54,12 @@ npm run typecheck
 npm run lint
 npm run build
 ```
+
+## Deployment
+
+- Hosted on Vercel
+- Production alias: `tidal-north.vercel.app`
+- Build command: `npm run build`
 
 ## Performance Workflow
 
